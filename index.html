@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Lokhi 💛</title>
+<style>
+body {
+  margin:0;
+  height:100vh;
+  background:linear-gradient(135deg,#fff1eb,#ace0f9);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Segoe UI',sans-serif;
+  overflow:hidden;
+}
+
+/* Main card */
+.card{
+  background:white;
+  padding:40px 35px;
+  border-radius:22px;
+  text-align:center;
+  box-shadow:0 12px 35px rgba(0,0,0,.2);
+  z-index:2;
+  animation:fade 2s;
+}
+
+h2{
+  color:#ff5e78;
+}
+
+button{
+  padding:14px 26px;
+  border:none;
+  background:#ff5e78;
+  color:white;
+  border-radius:30px;
+  font-size:17px;
+  cursor:pointer;
+}
+
+/* BIG FLOATING HEARTS */
+.heart{
+  position:absolute;
+  font-size:42px;
+  animation:float 7s linear infinite;
+  opacity:0.85;
+}
+
+@keyframes float{
+  from{bottom:-15%;}
+  to{bottom:115%;}
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(25px);}
+  to{opacity:1;transform:none;}
+}
+
+/* Highlight name */
+.highlight{
+  color:#ff3e5f;
+  font-weight:bold;
+  font-size:22px;
+  text-shadow:0 0 6px rgba(255,94,120,0.5);
+}
+
+iframe{
+  display:none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hidden YouTube Audio: Ishq Ka Rang Safed Piya -->
+<iframe
+src="https://www.youtube.com/embed/6oZJvYV0FqE?autoplay=1&loop=1&playlist=6oZJvYV0FqE"
+allow="autoplay">
+</iframe>
+
+<div class="card" id="card">
+  <h2>Will you be my Lokhi forever?</h2>
+  <p>From today… till forever ♾️</p>
+  <button onclick="showLove()">Tap here 💛</button>
+</div>
+
+<script>
+/* Floating hearts */
+setInterval(()=>{
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="💛";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(6+Math.random()*3)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),9000);
+},350);
+
+/* Final surprise message */
+function showLove(){
+  document.getElementById("card").innerHTML = `
+    <h2>Will you be my Sona ma for the rest of our lives?</h2>
+    <p style="font-size:26px;">♥️ ♥️ ♥️</p>
+    <p style="font-size:21px;font-weight:bold;">
+      I LOVE YOU THE MOST <span class="highlight">RICKTA</span> 💛
+    </p>
+    <p style="font-size:20px;margin-top:10px;">
+      I will love you forever <span class="highlight">Rickta</span> ♾️
+    </p>
+  `;
+}
+</script>
+
+</body>
+</html>
